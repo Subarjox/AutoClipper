@@ -1,0 +1,26 @@
+**Base URL:** ai2.masanto.id/v1
+**Model Tersedia:**
+* deepseek-4-flash
+* qwen3-coder-flash
+* kimi-k2.5
+**API Keys:**
+> sk-dorouter-vGV6RTCkZj-dlOrapTVQDM8JOe4Dt7Fd
+> sk-dorouter-Zcw8w_3a7ulnJvMkMRIJsNYEQzl8icLK
+> sk-dorouter-66KieMkCEr1kwlah-UO-5i2LGDIeSNsT
+> sk-dorouter-UTNZigZZxRJVEjuEk81KeFvhiXgKWyB1
+> sk-dorouter-kVdYTpgJkQn5FfNwPRecMVJPzr1itd6K
+
+**Base URL:** ai.masanto.id/v1
+**Model Tersedia:**
+* deepseek-v4-pro
+* deepseek-4-flash
+* qwen3-coder-flash
+* kimi-k2.6
+* kimi-k2.5
+* glm-5
+* minimax-m2.5
+**API Keys:**
+> sk-dorouter-s4KPExEXyicu4bO_KMzlvWqooWy9ZS9i
+> sk-dorouter-Kou2hEGnhFK10qLbVbWdYZy-kAQ6FVx-
+> sk-dorouter-asyxVNC0zyUdGoH7PFSy6YJWq_Sc_iUd
+> sk-dorouter-aIMtz7Kuq7GEbDjxuV5wt8ssT1-5CMGL

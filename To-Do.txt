@@ -1,0 +1,5 @@
+People Tracker : track orang dalam video
+Editor : Edit dengan style terentu
+Auto Upload : Upload ke Youtube, Tiktok, Instagram 3 jam sekali 
+Performance Tracker : Track performa Setiap klip
+Improver : improve berdasarkan konten piral(style edit, momen pada saat klip, dll.)

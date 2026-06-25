@@ -1,0 +1,30 @@
+# ── Core Vision ────────────────────────────────────────
+ultralytics==8.3.52             # YOLOv8 — face detection
+deep-sort-realtime==1.3.2       # DeepSORT — multi-object tracking
+mediapipe==0.10.18              # Face landmarks + lip movement
+opencv-python==4.10.0.84        # Video frame I/O
+opencv-contrib-python==4.10.0.84
+
+# ── Audio / Speaker Detection ──────────────────────────
+silero-vad==5.1.2               # Voice Activity Detection
+torch==2.5.1                    # PyTorch (dibutuhkan silero + YOLO)
+torchaudio==2.5.1               # Audio processing
+librosa==0.10.2                 # Audio feature extraction
+
+# ── Numerical / Signal Processing ─────────────────────
+numpy==1.26.4
+scipy==1.14.1                   # Kalman filter & smoothing
+
+# ── Video Processing ───────────────────────────────────
+ffmpeg-python==0.2.0
+moviepy==1.0.3                  # Untuk audio extraction sementara
+
+# ── Visualization & Debugging ─────────────────────────
+Pillow==11.0.0
+rich==13.9.4
+loguru==0.7.3
+
+# ── Web API (nanti) ───────────────────────────────────
+fastapi==0.115.6
+uvicorn==0.32.1
+python-multipart==0.0.18
